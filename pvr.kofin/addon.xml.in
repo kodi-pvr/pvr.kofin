@@ -22,7 +22,59 @@
     <assets>
       <icon>icon.png</icon>
     </assets>
+    <summary lang="ca_ES">Client PVR del Kodi per a la TV en directe de Jellyfin</summary>
+    <summary lang="cs_CZ">Klient PVR pro Kodi pro živou televizi Jellyfin</summary>
+    <summary lang="da_DK">Kodi-PVR-klient til Jellyfin-live-tv</summary>
+    <summary lang="de_DE">Kodi-PVR-Client für Jellyfin-Live-TV</summary>
+    <summary lang="el_GR">Πελάτης PVR του Kodi για ζωντανή τηλεόραση Jellyfin</summary>
     <summary lang="en_GB">Kodi PVR client for Jellyfin Live TV</summary>
+    <summary lang="es_ES">Cliente PVR de Kodi para la TV en directo de Jellyfin</summary>
+    <summary lang="es_MX">Cliente PVR de Kodi para la TV en vivo de Jellyfin</summary>
+    <summary lang="fi_FI">Kodin PVR-asiakasohjelma Jellyfinin live-TV:lle</summary>
+    <summary lang="fr_CA">Client PVR Kodi pour la TV en direct Jellyfin</summary>
+    <summary lang="fr_FR">Client PVR Kodi pour la TV en direct Jellyfin</summary>
+    <summary lang="hu_HU">Kodi PVR-kliens a Jellyfin élő TV-jéhez</summary>
+    <summary lang="it_IT">Client PVR di Kodi per la TV in diretta Jellyfin</summary>
+    <summary lang="ja_JP">Jellyfin ライブTV 向けの Kodi PVR クライアント</summary>
+    <summary lang="ko_KR">Jellyfin 라이브 TV용 Kodi PVR 클라이언트</summary>
+    <summary lang="nb_NO">Kodi-PVR-klient for Jellyfin live-TV</summary>
+    <summary lang="nl_NL">Kodi-PVR-client voor Jellyfin live-tv</summary>
+    <summary lang="pl_PL">Klient PVR Kodi dla telewizji na żywo Jellyfin</summary>
+    <summary lang="pt_BR">Cliente PVR do Kodi para a TV ao vivo Jellyfin</summary>
+    <summary lang="pt_PT">Cliente PVR do Kodi para a TV em direto Jellyfin</summary>
+    <summary lang="ro_RO">Client PVR Kodi pentru televiziunea în direct Jellyfin</summary>
+    <summary lang="ru_RU">PVR-клиент Kodi для прямого эфира Jellyfin</summary>
+    <summary lang="sk_SK">Klient PVR pre Kodi pre živú televíziu Jellyfin</summary>
+    <summary lang="sv_SE">Kodi-PVR-klient för Jellyfin live-TV</summary>
+    <summary lang="uk_UA">PVR-клієнт Kodi для прямого ефіру Jellyfin</summary>
+    <summary lang="zh_CN">适用于 Jellyfin 直播电视的 Kodi PVR 客户端</summary>
+    <summary lang="zh_TW">適用於 Jellyfin 直播電視的 Kodi PVR 用戶端</summary>
+    <description lang="ca_ES">Integració PVR del Kodi per a la TV en directe de Jellyfin. Proporciona canals de TV en directe, EPG, enregistraments i temporitzadors des d&apos;un servidor Jellyfin.</description>
+    <description lang="cs_CZ">Integrace PVR v Kodi pro živou televizi Jellyfin. Poskytuje kanály živé televize, EPG, nahrávky a časovače ze serveru Jellyfin.</description>
+    <description lang="da_DK">Kodi-PVR-integration til Jellyfin-live-tv. Leverer live-tv-kanaler, EPG, optagelser og timere fra en Jellyfin-server.</description>
+    <description lang="de_DE">Kodi-PVR-Integration für Jellyfin-Live-TV. Bietet Live-TV-Kanäle, EPG, Aufnahmen und Timer von einem Jellyfin-Server.</description>
+    <description lang="el_GR">Ενσωμάτωση PVR του Kodi για ζωντανή τηλεόραση Jellyfin. Παρέχει κανάλια ζωντανής τηλεόρασης, EPG, εγγραφές και χρονοδιακόπτες από έναν διακομιστή Jellyfin.</description>
     <description lang="en_GB">Kodi PVR integration for Jellyfin Live TV. Provides live TV channels, EPG, recordings, and timers from a Jellyfin server.</description>
+    <description lang="es_ES">Integración PVR de Kodi para la TV en directo de Jellyfin. Proporciona canales de TV en directo, EPG, grabaciones y temporizadores desde un servidor Jellyfin.</description>
+    <description lang="es_MX">Integración PVR de Kodi para la TV en vivo de Jellyfin. Proporciona canales de TV en vivo, EPG, grabaciones y temporizadores desde un servidor Jellyfin.</description>
+    <description lang="fi_FI">Kodin PVR-integraatio Jellyfinin live-TV:lle. Tarjoaa live-TV-kanavat, EPG:n, tallenteet ja ajastimet Jellyfin-palvelimelta.</description>
+    <description lang="fr_CA">Intégration PVR de Kodi pour la TV en direct Jellyfin. Fournit les chaînes de TV en direct, le guide des programmes (EPG), les enregistrements et les programmations depuis un serveur Jellyfin.</description>
+    <description lang="fr_FR">Intégration PVR de Kodi pour la TV en direct Jellyfin. Fournit les chaînes de TV en direct, le guide des programmes (EPG), les enregistrements et les programmations depuis un serveur Jellyfin.</description>
+    <description lang="hu_HU">Kodi PVR-integráció a Jellyfin élő TV-jéhez. Élő TV-csatornákat, EPG-t, felvételeket és időzítőket biztosít egy Jellyfin-kiszolgálóról.</description>
+    <description lang="it_IT">Integrazione PVR di Kodi per la TV in diretta Jellyfin. Fornisce canali TV in diretta, EPG, registrazioni e timer da un server Jellyfin.</description>
+    <description lang="ja_JP">Jellyfin ライブTV 向けの Kodi PVR 統合。Jellyfin サーバーからライブTVチャンネル、EPG、録画、タイマーを提供します。</description>
+    <description lang="ko_KR">Jellyfin 라이브 TV를 위한 Kodi PVR 통합. Jellyfin 서버에서 라이브 TV 채널, EPG, 녹화 및 타이머를 제공합니다.</description>
+    <description lang="nb_NO">Kodi-PVR-integrasjon for Jellyfin live-TV. Gir live-TV-kanaler, EPG, opptak og tidsur fra en Jellyfin-server.</description>
+    <description lang="nl_NL">Kodi-PVR-integratie voor Jellyfin live-tv. Biedt live-tv-kanalen, EPG, opnamen en timers van een Jellyfin-server.</description>
+    <description lang="pl_PL">Integracja PVR Kodi dla telewizji na żywo Jellyfin. Udostępnia kanały telewizji na żywo, EPG, nagrania i harmonogramy z serwera Jellyfin.</description>
+    <description lang="pt_BR">Integração PVR do Kodi para a TV ao vivo Jellyfin. Fornece canais de TV ao vivo, EPG, gravações e temporizadores a partir de um servidor Jellyfin.</description>
+    <description lang="pt_PT">Integração PVR do Kodi para a TV em direto Jellyfin. Fornece canais de TV em direto, EPG, gravações e temporizadores a partir de um servidor Jellyfin.</description>
+    <description lang="ro_RO">Integrare PVR Kodi pentru televiziunea în direct Jellyfin. Oferă canale TV în direct, EPG, înregistrări și programări dintr-un server Jellyfin.</description>
+    <description lang="ru_RU">Интеграция PVR в Kodi для прямого эфира Jellyfin. Предоставляет каналы прямого эфира, EPG, записи и таймеры с сервера Jellyfin.</description>
+    <description lang="sk_SK">Integrácia PVR v Kodi pre živú televíziu Jellyfin. Poskytuje kanály živej televízie, EPG, nahrávky a časovače zo servera Jellyfin.</description>
+    <description lang="sv_SE">Kodi-PVR-integration för Jellyfin live-TV. Tillhandahåller live-TV-kanaler, EPG, inspelningar och timers från en Jellyfin-server.</description>
+    <description lang="uk_UA">Інтеграція PVR у Kodi для прямого ефіру Jellyfin. Надає канали прямого ефіру, EPG, записи та таймери із сервера Jellyfin.</description>
+    <description lang="zh_CN">适用于 Jellyfin 直播电视的 Kodi PVR 集成。提供来自 Jellyfin 服务器的直播电视频道、EPG、录制和定时器。</description>
+    <description lang="zh_TW">適用於 Jellyfin 直播電視的 Kodi PVR 整合。提供來自 Jellyfin 伺服器的直播電視頻道、EPG、錄製與計時器。</description>
   </extension>
 </addon>
