@@ -1,3 +1,6 @@
+23.0.0
+- Initial Kodi v23 Q release
+
 v22.20.1
 - The add-on is now maintained by Team Kodi and available from the official Kodi add-on repository
 - Translations are now done on Kodi's Weblate
