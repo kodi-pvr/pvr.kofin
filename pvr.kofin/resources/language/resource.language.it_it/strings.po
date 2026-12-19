@@ -6,23 +6,24 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: pvr.kofin\n"
-"Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-06-26 00:00+0000\n"
-"Last-Translator: Claude (machine translation) <noreply@anthropic.com>\n"
-"Language-Team: Italian\n"
-"Language: it_IT\n"
+"Report-Msgid-Bugs-To: translations@kodi.tv\n"
+"PO-Revision-Date: 2026-12-15 03:18+0000\n"
+"Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
+"Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-pvr-clients/pvr-kofin/it_it/>\n"
+"Language: it_it\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Kodi PVR client for Jellyfin Live TV"
-msgstr "Client PVR di Kodi per la TV in diretta Jellyfin"
+msgstr "Client PVR Kodi per la Live TV di Jellyfin"
 
 msgctxt "Addon Description"
 msgid "Kodi PVR integration for Jellyfin Live TV. Provides live TV channels, EPG, recordings, and timers from a Jellyfin server."
-msgstr "Integrazione PVR di Kodi per la TV in diretta Jellyfin. Fornisce canali TV in diretta, EPG, registrazioni e timer da un server Jellyfin."
+msgstr "Integrazione PVR di Kodi per la Live TV di Jellyfin. Fornisce canali Live TV, EPG, registrazioni e timer da un server Jellyfin."
 
 msgctxt "#30620"
 msgid "Transcoding"
@@ -34,7 +35,7 @@ msgstr "Forza il remux"
 
 msgctxt "#30623"
 msgid "Remux into HLS and copy the source codecs. Does not use Maximum audio channels or streaming bitrate. Direct play codecs, Allowed HDR types and Maximum resolution still apply. In Jellyfin tuner settings; For faster channel switching, disable: Read input at native frame rate. For reuse of tuners, enable: Allow stream sharing."
-msgstr "Esegue il remux in HLS e copia i codec di origine. Non usa Numero massimo di canali audio né il bitrate di streaming. I codec di riproduzione diretta, i tipi HDR consentiti e la risoluzione massima restano validi. Nelle impostazioni del sintonizzatore Jellyfin; Per un cambio canale più rapido, disattiva: Read input at native frame rate. Per riutilizzare i sintonizzatori, attiva: Allow stream sharing."
+msgstr "Esegue il remux in HLS e copia i codec di origine. Non usa Numero massimo di canali audio né Bitrate massimo di streaming. Restano validi Codec video per la riproduzione diretta, Codec audio per la riproduzione diretta, Tipi di HDR consentiti e Risoluzione massima. Nelle impostazioni del sintonizzatore di Jellyfin; per un cambio canale più rapido, disattiva: Read input at native frame rate. Per riutilizzare i sintonizzatori, attiva: Allow stream sharing."
 
 msgctxt "#30624"
 msgid "Preferred video codec"
@@ -42,7 +43,7 @@ msgstr "Codec video preferito"
 
 msgctxt "#30625"
 msgid "The video codec to request when transcoding. AV1 will not be chosen by Jellyfin for encoding unless the source codec is also AV1 or the source codec is turned off for direct play."
-msgstr "Il codec video da richiedere durante la transcodifica. Jellyfin non sceglierà l'AV1 per la codifica a meno che anche il codec di origine sia AV1 o che il codec di origine sia disattivato per la riproduzione diretta."
+msgstr "Il codec video da richiedere durante la transcodifica. Jellyfin non sceglierà AV1 per la codifica a meno che anche il codec di origine sia AV1 oppure il codec di origine sia disattivato per la riproduzione diretta."
 
 msgctxt "#30626"
 msgid "H264"
@@ -82,7 +83,7 @@ msgstr "Bitrate massimo di streaming"
 
 msgctxt "#30635"
 msgid "Any value other than unlimited disables direct play. If a stream is below the limit it will remux and if above it will transcode."
-msgstr "Qualsiasi valore diverso da illimitato disattiva la riproduzione diretta. Se un flusso è al di sotto del limite verrà rimuxato, se è al di sopra verrà transcodificato."
+msgstr "Qualsiasi valore diverso da Illimitato disattiva la riproduzione diretta. Se un flusso è al di sotto del limite verrà sottoposto a remux, se è al di sopra verrà transcodificato."
 
 msgctxt "#30636"
 msgid "1 Mbps"
@@ -158,7 +159,7 @@ msgstr "Add-on InputStream"
 
 msgctxt "#30662"
 msgid "InputStream for live TV. FFmpeg (Kodi internal) and Adaptive skip within the server's HLS buffer. FFmpeg Direct timeshifts with a local buffer. FFmpeg Direct and Adaptive need their add-on installed."
-msgstr "InputStream per la TV in diretta. FFmpeg (interno di Kodi) e Adaptive consentono di saltare all'interno del buffer HLS del server. FFmpeg Direct gestisce il timeshift con un buffer locale. FFmpeg Direct e Adaptive richiedono che il relativo add-on sia installato."
+msgstr "InputStream per la Live TV. FFmpeg (interno di Kodi) e Adaptive consentono di saltare all'interno del buffer HLS del server. FFmpeg Direct esegue il timeshift con un buffer locale. FFmpeg Direct e Adaptive richiedono che il relativo add-on sia installato."
 
 msgctxt "#30663"
 msgid "FFmpeg Direct"
@@ -174,15 +175,15 @@ msgstr "FFmpeg (interno di Kodi)"
 
 msgctxt "#30666"
 msgid "Enable timeshift"
-msgstr "Abilita il timeshift"
+msgstr "Abilita timeshift"
 
 msgctxt "#30667"
 msgid "Buffer the live stream from the point playback began. Buffer is created on the client, control the maximum size through inputstream.ffmpegdirect settings."
-msgstr "Memorizza nel buffer il flusso in diretta dal punto in cui è iniziata la riproduzione. Il buffer viene creato sul client; controlla la dimensione massima tramite le impostazioni di inputstream.ffmpegdirect."
+msgstr "Memorizza nel buffer il flusso live dal punto in cui è iniziata la riproduzione. Il buffer viene creato sul client; controlla la dimensione massima tramite le impostazioni di inputstream.ffmpegdirect."
 
 msgctxt "#30668"
 msgid "In-progress recording InputStream"
-msgstr "InputStream per registrazione in corso"
+msgstr "InputStream per le registrazioni in corso"
 
 msgctxt "#30669"
 msgid "InputStream for in-progress recordings. Adaptive needs its add-on installed."
@@ -202,7 +203,7 @@ msgstr "Con quale frequenza ricaricare i dati dei canali da Jellyfin."
 
 msgctxt "#30674"
 msgid "Connection check timeout (seconds)"
-msgstr "Timeout del controllo della connessione (secondi)"
+msgstr "Timeout controllo connessione (secondi)"
 
 msgctxt "#30675"
 msgid "How long to wait for a response when checking the Jellyfin server connection."
@@ -210,7 +211,7 @@ msgstr "Quanto tempo attendere una risposta durante il controllo della connessio
 
 msgctxt "#30676"
 msgid "Connection check interval (seconds)"
-msgstr "Intervallo di controllo della connessione (secondi)"
+msgstr "Intervallo controllo connessione (secondi)"
 
 msgctxt "#30677"
 msgid "How often to check if the Jellyfin server is reachable."
@@ -226,11 +227,11 @@ msgstr "Indirizzo del server"
 
 msgctxt "#30702"
 msgid "Address of your Jellyfin server, e.g. 192.168.1.10:8096 or https://jellyfin.example.com. Without a scheme, http and port 8096 are assumed. HTTPS is recommended when connecting over the internet. Reverse-proxy sub-paths (e.g. /jellyfin) are not supported — use host and optional port only."
-msgstr "Indirizzo del tuo server Jellyfin, ad es. 192.168.1.10:8096 o https://jellyfin.example.com. Senza schema vengono usati http e la porta 8096. HTTPS è consigliato per l'accesso via Internet. I sottopercorsi di reverse proxy (ad es. /jellyfin) non sono supportati: usa solo host ed eventualmente la porta."
+msgstr "Indirizzo del tuo server Jellyfin, ad es. 192.168.1.10:8096 o https://jellyfin.example.com. Senza schema vengono presunti http e la porta 8096. Si consiglia HTTPS per le connessioni via Internet. I sottopercorsi del reverse proxy (ad es. /jellyfin) non sono supportati: usa solo l'host e, facoltativamente, la porta."
 
 msgctxt "#30703"
 msgid "Login"
-msgstr "Accedi"
+msgstr "Accesso"
 
 msgctxt "#30704"
 msgid "Server name"
@@ -238,11 +239,11 @@ msgstr "Nome del server"
 
 msgctxt "#30705"
 msgid "Logout"
-msgstr "Esci"
+msgstr "Disconnessione"
 
 msgctxt "#30706"
 msgid "Username/Password"
-msgstr "Nome utente/password"
+msgstr "Nome utente/Password"
 
 msgctxt "#30707"
 msgid "Quick Connect"
@@ -286,7 +287,7 @@ msgstr "Nome utente"
 
 msgctxt "#30717"
 msgid "Test Connection"
-msgstr "Prova la connessione"
+msgstr "Verifica connessione"
 
 msgctxt "#30724"
 msgid "Kofin PVR Settings"
@@ -302,31 +303,31 @@ msgstr "Riavvia l'add-on"
 
 msgctxt "#30727"
 msgid "Server connection uses unencrypted HTTP over a non-private network. HTTPS is recommended."
-msgstr "La connessione al server usa HTTP non cifrato su una rete non privata. È consigliato HTTPS."
+msgstr "La connessione al server usa HTTP non crittografato su una rete non privata. Si consiglia HTTPS."
 
 msgctxt "#30730"
 msgid "Catchup"
-msgstr "Catchup"
+msgstr "Recupero"
 
 msgctxt "#30731"
 msgid "Enable catchup (IPTV)"
-msgstr "Abilita il catchup (IPTV)"
+msgstr "Abilita recupero (IPTV)"
 
 msgctxt "#30732"
 msgid "Enable catchup/ archive if supported by your provider. Catchup always plays direct via inputstream.ffmpegdirect, which must be installed. Requires a reference M3U file (see Advanced section) that matches your Jellyfin channel names and contains catchup tags which are omitted by Jellyfin."
-msgstr "Abilita il catchup/archivio se supportato dal tuo provider. La riproduzione del catchup avviene sempre direttamente tramite inputstream.ffmpegdirect, che deve essere installato. Richiede un file M3U di riferimento (vedi la sezione Avanzate) che corrisponda ai nomi dei tuoi canali Jellyfin e contenga i tag catchup, omessi da Jellyfin."
+msgstr "Abilita recupero/archivio se supportato dal tuo fornitore. Il recupero viene sempre riprodotto direttamente tramite inputstream.ffmpegdirect, che deve essere installato. Richiede un file M3U di riferimento (vedi la sezione Avanzate) che corrisponda ai nomi dei canali Jellyfin e contenga i tag di recupero, omessi da Jellyfin."
 
 msgctxt "#30739"
 msgid "Query format string"
-msgstr "Stringa di formato della query"
+msgstr "Formato stringa della richiesta"
 
 msgctxt "#30740"
 msgid "A provider-dependent format string for catchup URLs. Used as a default when channels don't specify their own catchup-source. E.g. &cutv={Y}-{m}-{d}T{H}:{M}:{S}"
-msgstr "Una stringa di formato dipendente dal provider per gli URL di catchup. Usata come predefinita quando i canali non specificano un proprio catchup-source. Es.: &cutv={Y}-{m}-{d}T{H}:{M}:{S}"
+msgstr "Una stringa di formato, dipendente dal fornitore, per gli URL di recupero. Usata come predefinita quando i canali non specificano un proprio catchup-source. Ad es. &cutv={Y}-{m}-{d}T{H}:{M}:{S}"
 
 msgctxt "#30741"
 msgid "Catchup window (days)"
-msgstr "Finestra di catchup (giorni)"
+msgstr "Finestra di recupero (giorni)"
 
 msgctxt "#30742"
 msgid "The number of days into the past in which it is possible to catch up on a programme."
@@ -334,43 +335,43 @@ msgstr "Il numero di giorni nel passato entro i quali è possibile recuperare un
 
 msgctxt "#30743"
 msgid "Default catchup mode for all channels"
-msgstr "Modalità di catchup predefinita per tutti i canali"
+msgstr "Modalità di recupero predefinita per tutti i canali"
 
 msgctxt "#30744"
 msgid "If set, all channels are assumed to support catchup using this mode. Channels with explicit catchup tags in the M3U will use their own mode."
-msgstr "Se impostata, si presume che tutti i canali supportino il catchup con questa modalità. I canali con tag di catchup espliciti nel M3U useranno la propria modalità."
+msgstr "Se impostata, si presume che tutti i canali supportino il recupero con questa modalità. I canali con tag di recupero espliciti nell'M3U useranno la propria modalità."
 
 msgctxt "#30745"
 msgid "Play from EPG in live TV mode (timeshift)"
-msgstr "Riproduci dall'EPG in modalità TV in diretta (timeshift)"
+msgstr "Riproduci da EPG in modalità Live TV (timeshift)"
 
 msgctxt "#30746"
 msgid "When enabled, selecting a past programme plays it as a timeshifted live stream (can skip forward/back through the catchup window). When disabled, it plays as a bounded video."
-msgstr "Quando è abilitata, selezionando un programma passato lo si riproduce come flusso in diretta con timeshift (è possibile avanzare/tornare indietro nella finestra di catchup). Quando è disabilitata, viene riprodotto come video delimitato."
+msgstr "Se abilitato, selezionando un programma passato viene riprodotto come flusso live con timeshift (è possibile avanzare/tornare indietro nella finestra di recupero). Se disabilitato, viene riprodotto come video delimitato."
 
 msgctxt "#30747"
 msgid "Buffer before programme start (minutes)"
-msgstr "Margine prima dell'inizio del programma (minuti)"
+msgstr "Buffer prima dell'inizio del programma (minuti)"
 
 msgctxt "#30748"
 msgid "Extra buffer time before the programme start when playing as a bounded video."
-msgstr "Tempo di margine aggiuntivo prima dell'inizio del programma durante la riproduzione come video delimitato."
+msgstr "Tempo di buffer aggiuntivo prima dell'inizio del programma durante la riproduzione come video delimitato."
 
 msgctxt "#30749"
 msgid "Buffer after programme end (minutes)"
-msgstr "Margine dopo la fine del programma (minuti)"
+msgstr "Buffer dopo la fine del programma (minuti)"
 
 msgctxt "#30750"
 msgid "Extra buffer time after the programme end when playing as a bounded video."
-msgstr "Tempo di margine aggiuntivo dopo la fine del programma durante la riproduzione come video delimitato."
+msgstr "Tempo di buffer aggiuntivo dopo la fine del programma durante la riproduzione come video delimitato."
 
 msgctxt "#30751"
 msgid "Catchup only on finished programmes"
-msgstr "Catchup solo sui programmi terminati"
+msgstr "Recupero solo sui programmi terminati"
 
 msgctxt "#30752"
 msgid "Only allow catchup playback on programmes that have already ended. The currently airing programme cannot be watched as catchup until it finishes."
-msgstr "Consenti la riproduzione in catchup solo per i programmi già terminati. Il programma attualmente in onda non può essere guardato in catchup finché non termina."
+msgstr "Consenti la riproduzione del recupero solo sui programmi già terminati. Il programma attualmente in onda non può essere guardato come recupero fino al termine."
 
 msgctxt "#30760"
 msgid "Disabled"
@@ -386,7 +387,7 @@ msgstr "Aggiungi"
 
 msgctxt "#30763"
 msgid "Shift (SIPTV)"
-msgstr "Spostamento (SIPTV)"
+msgstr "Shift (SIPTV)"
 
 msgctxt "#30770"
 msgid "Local path"
@@ -402,11 +403,11 @@ msgstr "Playlist di riferimento"
 
 msgctxt "#30773"
 msgid "Use reference playlist"
-msgstr "Usa una playlist di riferimento"
+msgstr "Usa la playlist di riferimento"
 
 msgctxt "#30774"
 msgid "Load a reference M3U playlist that decorates Jellyfin channels with channel groups, KodiProps (inputstream selection, headers), KofinProps (per-channel overrides) and catchup metadata. Channels are matched by name (case-insensitive)."
-msgstr "Carica una playlist M3U di riferimento che arricchisce i canali Jellyfin con gruppi di canali, KodiProps (selezione dell'inputstream, intestazioni), KofinProps (override per canale) e metadati di catchup. I canali vengono associati per nome (senza distinzione tra maiuscole e minuscole)."
+msgstr "Carica una playlist M3U di riferimento che arricchisce i canali Jellyfin con gruppi di canali, KodiProps (selezione dell'inputstream, intestazioni), KofinProps (override per canale) e metadati di recupero. I canali vengono abbinati per nome (senza distinzione tra maiuscole e minuscole)."
 
 msgctxt "#30775"
 msgid "Reference playlist location"
@@ -422,7 +423,7 @@ msgstr "File della playlist di riferimento"
 
 msgctxt "#30778"
 msgid "Path to the reference M3U file on the local filesystem."
-msgstr "Percorso del file M3U di riferimento sul file system locale."
+msgstr "Percorso del file M3U di riferimento nel file system locale."
 
 msgctxt "#30779"
 msgid "Reference playlist URL"
@@ -434,19 +435,19 @@ msgstr "URL della playlist M3U di riferimento."
 
 msgctxt "#30781"
 msgid "Direct play video codecs"
-msgstr "Codec video per riproduzione diretta"
+msgstr "Codec video per la riproduzione diretta"
 
 msgctxt "#30782"
 msgid "Video codecs that can direct play or remux. Codecs not selected will be transcoded to the preferred video codec."
-msgstr "Codec video che possono essere riprodotti direttamente o rimuxati. I codec non selezionati verranno transcodificati nel codec video preferito."
+msgstr "Codec video che possono essere riprodotti direttamente o sottoposti a remux. I codec non selezionati verranno transcodificati nel codec video preferito."
 
 msgctxt "#30783"
 msgid "Direct play audio codecs"
-msgstr "Codec audio per riproduzione diretta"
+msgstr "Codec audio per la riproduzione diretta"
 
 msgctxt "#30784"
 msgid "Audio codecs that can be copied through. Codecs not selected will be transcoded to the preferred audio codec."
-msgstr "Codec audio che possono essere copiati senza ricodifica. I codec non selezionati verranno transcodificati nel codec audio preferito."
+msgstr "Codec audio che possono essere copiati così come sono. I codec non selezionati verranno transcodificati nel codec audio preferito."
 
 msgctxt "#30796"
 msgid "MPEG-2"
@@ -482,7 +483,7 @@ msgstr "Forza la transcodifica"
 
 msgctxt "#30807"
 msgid "Force the server to transcode to the preferred video and audio codecs instead of remuxing. Video and audio copies are turned off. Honours the bitrate cap, the channel cap, allowed codecs, HDR types and resolution."
-msgstr "Forza il server a transcodificare nel codec video preferito anziché effettuare il remux. Il bitrate viene limitato a quello di origine (o al bitrate massimo di streaming, se inferiore) per attivare la ricodifica."
+msgstr "Forza il server a transcodificare nei codec video e audio preferiti invece di eseguire il remux. Le copie di video e audio sono disattivate. Rispetta il limite di bitrate, il limite dei canali, i codec consentiti, i tipi di HDR e la risoluzione."
 
 msgctxt "#30802"
 msgid "H264 10-bit"
@@ -498,7 +499,7 @@ msgstr "Numero massimo di canali audio"
 
 msgctxt "#30792"
 msgid "Maximum number of audio channels allowed when transcoding. Streams with more channels will be downmixed. No effect on direct playback."
-msgstr "Numero massimo di canali audio consentiti durante la transcodifica. I flussi con più canali verranno ridotti (downmix). Nessun effetto sulla riproduzione diretta."
+msgstr "Numero massimo di canali audio consentiti durante la transcodifica. I flussi con più canali verranno ridotti con downmix. Nessun effetto sulla riproduzione diretta."
 
 msgctxt "#30793"
 msgid "Stereo (2)"
@@ -538,19 +539,19 @@ msgstr "Dolby Vision"
 
 msgctxt "#30816"
 msgid "Dolby Vision (HDR10 fallback)"
-msgstr "Dolby Vision (fallback HDR10)"
+msgstr "Dolby Vision (HDR10 di riserva)"
 
 msgctxt "#30817"
 msgid "Dolby Vision (HLG fallback)"
-msgstr "Dolby Vision (fallback HLG)"
+msgstr "Dolby Vision (HLG di riserva)"
 
 msgctxt "#30818"
 msgid "Dolby Vision (SDR fallback)"
-msgstr "Dolby Vision (fallback SDR)"
+msgstr "Dolby Vision (SDR di riserva)"
 
 msgctxt "#30819"
 msgid "Dolby Vision Profile 7 (EL)"
-msgstr "Dolby Vision Profile 7 (EL)"
+msgstr "Dolby Vision Profilo 7 (EL)"
 
 msgctxt "#30820"
 msgid "Dolby Vision + HDR10+"
@@ -558,7 +559,7 @@ msgstr "Dolby Vision + HDR10+"
 
 msgctxt "#30821"
 msgid "Dolby Vision Profile 7 + HDR10+"
-msgstr "Dolby Vision Profile 7 + HDR10+"
+msgstr "Dolby Vision Profilo 7 + HDR10+"
 
 msgctxt "#30822"
 msgid "Maximum resolution"
@@ -566,7 +567,7 @@ msgstr "Risoluzione massima"
 
 msgctxt "#30823"
 msgid "Caps video by width; higher-resolution sources are downscaled by the server."
-msgstr "Limita il video in base alla larghezza; le sorgenti a risoluzione più elevata vengono ridimensionate dal server."
+msgstr "Limita il video in base alla larghezza; le sorgenti a risoluzione superiore vengono ridimensionate dal server."
 
 msgctxt "#30824"
 msgid "480p"
@@ -602,7 +603,7 @@ msgstr "Intervallo di interrogazione timer/registrazioni"
 
 msgctxt "#30832"
 msgid "Seconds between polls of the Jellyfin server for timer and recording changes (recordings scheduled or finished elsewhere, EPG recording indicators, widgets). Clamped between 15 and 3600."
-msgstr "Secondi tra le interrogazioni al server Jellyfin per rilevare modifiche a timer e registrazioni (registrazioni programmate o completate altrove, indicatori di registrazione nell'EPG, widget). Limitato tra 15 e 3600."
+msgstr "Secondi tra le interrogazioni al server Jellyfin per rilevare modifiche a timer e registrazioni (registrazioni pianificate o terminate altrove, indicatori di registrazione nell'EPG, widget). Limitato tra 15 e 3600."
 
 msgctxt "#30833"
 msgid "Session expired. Please log in again."
@@ -618,7 +619,7 @@ msgstr "Impossibile eliminare il timer"
 
 msgctxt "#30836"
 msgid "Connection failed"
-msgstr "Connessione non riuscita"
+msgstr "Connessione fallita"
 
 msgctxt "#30837"
 msgid "Connection successful"
@@ -638,7 +639,7 @@ msgstr "Jellyfin non supporta la modifica dei timer"
 
 msgctxt "#30841"
 msgid "Recording finished"
-msgstr "Registrazione completata"
+msgstr "Registrazione terminata"
 
 msgctxt "#30844"
 msgid "Find servers on local network"
@@ -654,7 +655,7 @@ msgstr "Seleziona un server"
 
 msgctxt "#30847"
 msgid "Searching for Jellyfin servers…"
-msgstr "Ricerca di server Jellyfin…"
+msgstr "Ricerca dei server Jellyfin…"
 
 msgctxt "#30848"
 msgid "Checking servers…"
@@ -666,19 +667,19 @@ msgstr "non ha risposto"
 
 msgctxt "#30850"
 msgid "No Jellyfin servers answered — enter the address manually"
-msgstr "Nessun server Jellyfin ha risposto — inserisci l'indirizzo manualmente"
+msgstr "Nessun server Jellyfin ha risposto: inserisci manualmente l'indirizzo"
 
 msgctxt "#30851"
 msgid "%s includes a path, which this add-on cannot use — enter the address manually"
-msgstr "%s include un percorso che questo add-on non può usare — inserisci l'indirizzo manualmente"
+msgstr "%s include un percorso che questo add-on non può usare: inserisci manualmente l'indirizzo"
 
 msgctxt "#30852"
 msgid "%s did not answer — the address it gave may not work here"
-msgstr "%s non ha risposto — l'indirizzo fornito potrebbe non funzionare qui"
+msgstr "%s non ha risposto: l'indirizzo fornito potrebbe non funzionare qui"
 
 msgctxt "#30857"
 msgid "Enter this code in an already logged in client:"
-msgstr "Inserisci questo codice in un client già connesso:"
+msgstr "Inserisci questo codice in un client in cui hai già eseguito l'accesso:"
 
 msgctxt "#30858"
 msgid "Code: %s"
@@ -698,7 +699,7 @@ msgstr "Registra una volta (EPG)"
 
 msgctxt "#30862"
 msgid "Record once (created by series rule)"
-msgstr "Registra una volta (creata da una regola di serie)"
+msgstr "Registra una volta (creata da una regola serie)"
 
 msgctxt "#30863"
 msgid "Record series"
@@ -710,19 +711,19 @@ msgstr "Mostra notifiche"
 
 msgctxt "#30865"
 msgid "Pop-ups for background events, such as a finished recording or an expired login. Replies to the buttons in these settings are always shown."
-msgstr "Popup per gli eventi in background, come una registrazione terminata o un accesso scaduto. Le risposte ai pulsanti di queste impostazioni vengono sempre mostrate."
+msgstr "Popup per eventi in background, come una registrazione terminata o un accesso scaduto. Le risposte ai pulsanti in queste impostazioni vengono sempre mostrate."
 
 msgctxt "#30866"
 msgid "Catchup needs inputstream.ffmpegdirect installed and enabled"
-msgstr "Il catchup richiede inputstream.ffmpegdirect installato e attivato"
+msgstr "Il recupero richiede inputstream.ffmpegdirect installato e abilitato"
 
 msgctxt "#30867"
 msgid "Skipping"
-msgstr "Salti"
+msgstr "Salto"
 
 msgctxt "#30868"
 msgid "Fetch Jellyfin media segments (intro, credits, recap, preview, commercial) during playback and act on them per type."
-msgstr "Recupera i segmenti multimediali di Jellyfin (intro, titoli di coda, riepilogo, anteprima, pubblicità) durante la riproduzione e agisci in base al tipo."
+msgstr "Recupera i segmenti multimediali di Jellyfin (intro, titoli di coda, riepilogo, anteprima, pubblicità) durante la riproduzione e agisci su di essi in base al tipo."
 
 msgctxt "#30869"
 msgid "Commercials"
@@ -730,7 +731,7 @@ msgstr "Pubblicità"
 
 msgctxt "#30870"
 msgid "Off ignores commercial segments. Auto skips past them. Ask shows a skip button. Breaks found while a recording is still being written are picked up during playback."
-msgstr "Off ignora i segmenti pubblicitari, Auto li salta, Chiedi mostra un pulsante di salto. Le pause trovate mentre una registrazione è ancora in corso vengono recepite durante la riproduzione."
+msgstr "Off ignora i segmenti pubblicitari. Auto li salta. Chiedi mostra un pulsante di salto. Le interruzioni trovate mentre una registrazione è ancora in scrittura vengono rilevate durante la riproduzione."
 
 msgctxt "#30871"
 msgid "Off"
@@ -750,19 +751,19 @@ msgstr "Nascondi il pulsante di salto dopo"
 
 msgctxt "#30875"
 msgid "How far into a break the skip button disappears, so it stops covering the picture once you have decided not to press it. 100% keeps it up for the whole break."
-msgstr "Quanto avanti nella pausa il pulsante di salto scompare, così da non coprire più l'immagine quando hai deciso di non premerlo. 100% lo mantiene per tutta la pausa."
+msgstr "A che punto dell'interruzione il pulsante di salto scompare, così da non coprire più l'immagine dopo aver deciso di non premerlo. Con il 100% resta visibile per tutta l'interruzione."
 
 msgctxt "#30876"
 msgid "Check for new breaks every"
-msgstr "Cerca nuove pause ogni"
+msgstr "Cerca nuove interruzioni ogni"
 
 msgctxt "#30877"
 msgid "Seconds between checks for breaks found since playback started, on a recording still being written."
-msgstr "Secondi tra le ricerche di pause trovate dall'inizio della riproduzione, su una registrazione in corso."
+msgstr "Secondi tra un controllo e l'altro per le interruzioni trovate dopo l'inizio della riproduzione, su una registrazione ancora in scrittura."
 
 msgctxt "#30878"
 msgid "Skip Ad"
-msgstr "Salta la pubblicità"
+msgstr "Salta pubblicità"
 
 msgctxt "#30879"
 msgid "Close"
@@ -786,7 +787,7 @@ msgstr "Titoli di coda"
 
 msgctxt "#30884"
 msgid "Off ignores credits, Auto seeks past them, Ask offers Skip Outro."
-msgstr "Off ignora i titoli di coda, Auto li supera, Chiedi propone «Salta i titoli»."
+msgstr "Off ignora i titoli di coda, Auto li supera, Chiedi propone Salta titoli di coda."
 
 msgctxt "#30885"
 msgid "Recaps"
@@ -806,19 +807,19 @@ msgstr "Off ignora i segmenti di anteprima, Auto li salta, Chiedi mostra un puls
 
 msgctxt "#30889"
 msgid "Skip Intro"
-msgstr "Salta l'intro"
+msgstr "Salta intro"
 
 msgctxt "#30890"
 msgid "Skip Outro"
-msgstr "Salta i titoli"
+msgstr "Salta titoli di coda"
 
 msgctxt "#30891"
 msgid "Skip Recap"
-msgstr "Salta il riepilogo"
+msgstr "Salta riepilogo"
 
 msgctxt "#30892"
 msgid "Skip Preview"
-msgstr "Salta l'anteprima"
+msgstr "Salta anteprima"
 
 msgctxt "#30893"
 msgid "Skipped intro"
