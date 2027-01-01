@@ -6,15 +6,16 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: pvr.kofin\n"
-"Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-06-26 00:00+0000\n"
-"Last-Translator: Claude (machine translation) <noreply@anthropic.com>\n"
-"Language-Team: Spanish\n"
-"Language: es_ES\n"
+"Report-Msgid-Bugs-To: translations@kodi.tv\n"
+"PO-Revision-Date: 2026-12-19 11:51+0000\n"
+"Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
+"Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-pvr-clients/pvr-kofin/es_es/>\n"
+"Language: es_es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Kodi PVR client for Jellyfin Live TV"
@@ -34,7 +35,7 @@ msgstr "Forzar remuxado"
 
 msgctxt "#30623"
 msgid "Remux into HLS and copy the source codecs. Does not use Maximum audio channels or streaming bitrate. Direct play codecs, Allowed HDR types and Maximum resolution still apply. In Jellyfin tuner settings; For faster channel switching, disable: Read input at native frame rate. For reuse of tuners, enable: Allow stream sharing."
-msgstr "Remuxe a HLS y copia los códecs de origen. No usa Canales de audio máximos ni la tasa de bits de streaming. Los códecs de reproducción directa, los tipos HDR permitidos y la resolución máxima siguen aplicándose. En los ajustes del sintonizador de Jellyfin; Para un cambio de canal más rápido, desactive: Read input at native frame rate. Para reutilizar sintonizadores, active: Allow stream sharing."
+msgstr "Remuxa a HLS y copia los códecs de origen. No usa Canales de audio máximos ni la tasa de bits de streaming. Los códecs de reproducción directa, los tipos HDR permitidos y la resolución máxima siguen aplicándose. En los ajustes del sintonizador de Jellyfin: para cambiar de canal más rápido, desactivar: Read input at native frame rate. Para reutilizar sintonizadores, activar: Allow stream sharing."
 
 msgctxt "#30624"
 msgid "Preferred video codec"
@@ -154,11 +155,11 @@ msgstr "InputStream"
 
 msgctxt "#30661"
 msgid "InputStream addon"
-msgstr "Complemento InputStream"
+msgstr "Addon InputStream"
 
 msgctxt "#30662"
 msgid "InputStream for live TV. FFmpeg (Kodi internal) and Adaptive skip within the server's HLS buffer. FFmpeg Direct timeshifts with a local buffer. FFmpeg Direct and Adaptive need their add-on installed."
-msgstr "InputStream para la TV en directo. FFmpeg (interno de Kodi) y Adaptive permiten saltar dentro del búfer HLS del servidor. FFmpeg Direct hace diferido con un búfer local. FFmpeg Direct y Adaptive necesitan tener instalado su complemento."
+msgstr "InputStream para la TV en directo. FFmpeg (interno de Kodi) y Adaptive permiten saltar dentro del búfer HLS del servidor. FFmpeg Direct hace diferido con un búfer local. FFmpeg Direct y Adaptive necesitan tener instalado su Addon."
 
 msgctxt "#30663"
 msgid "FFmpeg Direct"
@@ -186,7 +187,7 @@ msgstr "InputStream para grabación en curso"
 
 msgctxt "#30669"
 msgid "InputStream for in-progress recordings. Adaptive needs its add-on installed."
-msgstr "InputStream para las grabaciones en curso. Adaptive necesita tener instalado su complemento."
+msgstr "InputStream para las grabaciones en curso. Adaptive necesita tener instalado su Addon."
 
 msgctxt "#30670"
 msgid "Advanced"
@@ -226,7 +227,7 @@ msgstr "Dirección del servidor"
 
 msgctxt "#30702"
 msgid "Address of your Jellyfin server, e.g. 192.168.1.10:8096 or https://jellyfin.example.com. Without a scheme, http and port 8096 are assumed. HTTPS is recommended when connecting over the internet. Reverse-proxy sub-paths (e.g. /jellyfin) are not supported — use host and optional port only."
-msgstr "Dirección de tu servidor Jellyfin, p. ej. 192.168.1.10:8096 o https://jellyfin.example.com. Sin esquema se asume http y el puerto 8096. Se recomienda HTTPS para conexiones a través de Internet. No se admiten subrutas de proxy inverso (p. ej. /jellyfin): usa solo host y puerto opcional."
+msgstr "Dirección del servidor Jellyfin, p. ej. 192.168.1.10:8096 o https://jellyfin.example.com. Sin esquema se asume http y el puerto 8096. Se recomienda HTTPS para conexiones a través de Internet. No se admiten subrutas de proxy inverso (p. ej. /jellyfin): usar solo el host y, opcionalmente, el puerto."
 
 msgctxt "#30703"
 msgid "Login"
@@ -242,7 +243,7 @@ msgstr "Cerrar sesión"
 
 msgctxt "#30706"
 msgid "Username/Password"
-msgstr "Usuario/contraseña"
+msgstr "Usuario/Contraseña"
 
 msgctxt "#30707"
 msgid "Quick Connect"
@@ -262,7 +263,7 @@ msgstr "Introduce la contraseña"
 
 msgctxt "#30711"
 msgid "Login successful! Restart addon to connect."
-msgstr "¡Sesión iniciada correctamente! Reinicia el complemento para conectar."
+msgstr "¡Sesión iniciada correctamente! Reinicia el Addon para conectar."
 
 msgctxt "#30712"
 msgid "Logged out successfully."
@@ -286,7 +287,7 @@ msgstr "Nombre de usuario"
 
 msgctxt "#30717"
 msgid "Test Connection"
-msgstr "Probar conexión"
+msgstr "Probar Conexión"
 
 msgctxt "#30724"
 msgid "Kofin PVR Settings"
@@ -298,7 +299,7 @@ msgstr "Ajustes de FFmpeg Direct..."
 
 msgctxt "#30726"
 msgid "Restart addon"
-msgstr "Reiniciar complemento"
+msgstr "Reiniciar Addon"
 
 msgctxt "#30727"
 msgid "Server connection uses unencrypted HTTP over a non-private network. HTTPS is recommended."
@@ -314,7 +315,7 @@ msgstr "Activar catchup (IPTV)"
 
 msgctxt "#30732"
 msgid "Enable catchup/ archive if supported by your provider. Catchup always plays direct via inputstream.ffmpegdirect, which must be installed. Requires a reference M3U file (see Advanced section) that matches your Jellyfin channel names and contains catchup tags which are omitted by Jellyfin."
-msgstr "Activa el catchup/archivo si tu proveedor lo admite. La reproducción de catchup siempre se realiza directamente con inputstream.ffmpegdirect, que debe estar instalado. Requiere un archivo M3U de referencia (consulta la sección Avanzado) que coincida con los nombres de tus canales de Jellyfin y que contenga etiquetas de catchup, que Jellyfin omite."
+msgstr "Activa el catchup/archivo si el proveedor lo admite. El catchup siempre se reproduce directamente con inputstream.ffmpegdirect, que debe estar instalado. Requiere un archivo M3U de referencia (ver la sección Avanzado) que coincida con los nombres de los canales de Jellyfin y contenga las etiquetas de catchup que Jellyfin omite."
 
 msgctxt "#30739"
 msgid "Query format string"
@@ -322,7 +323,7 @@ msgstr "Cadena de formato de consulta"
 
 msgctxt "#30740"
 msgid "A provider-dependent format string for catchup URLs. Used as a default when channels don't specify their own catchup-source. E.g. &cutv={Y}-{m}-{d}T{H}:{M}:{S}"
-msgstr "Una cadena de formato dependiente del proveedor para las URL de catchup. Se usa como valor predeterminado cuando los canales no especifican su propio catchup-source. Ej.: &cutv={Y}-{m}-{d}T{H}:{M}:{S}"
+msgstr "Una cadena de formato dependiente del proveedor para las URL de catchup. Se usa como valor por defecto cuando los canales no especifican su propio catchup-source. Ej.: &cutv={Y}-{m}-{d}T{H}:{M}:{S}"
 
 msgctxt "#30741"
 msgid "Catchup window (days)"
@@ -334,7 +335,7 @@ msgstr "El número de días en el pasado durante los cuales es posible recuperar
 
 msgctxt "#30743"
 msgid "Default catchup mode for all channels"
-msgstr "Modo de catchup predeterminado para todos los canales"
+msgstr "Modo de catchup por defecto para todos los canales"
 
 msgctxt "#30744"
 msgid "If set, all channels are assumed to support catchup using this mode. Channels with explicit catchup tags in the M3U will use their own mode."
@@ -378,7 +379,7 @@ msgstr "Desactivado"
 
 msgctxt "#30761"
 msgid "Default"
-msgstr "Predeterminado"
+msgstr "Por defecto"
 
 msgctxt "#30762"
 msgid "Append"
@@ -414,7 +415,7 @@ msgstr "Ubicación de la lista de reproducción de referencia"
 
 msgctxt "#30776"
 msgid "Choose whether the reference playlist is stored locally or accessed via a URL."
-msgstr "Elige si la lista de reproducción de referencia se almacena localmente o se accede mediante una URL."
+msgstr "Permite elegir si la lista de reproducción de referencia se almacena localmente o se accede mediante una URL."
 
 msgctxt "#30777"
 msgid "Reference playlist file"
@@ -518,7 +519,7 @@ msgstr "Tipos de HDR permitidos"
 
 msgctxt "#30811"
 msgid "HDR formats allowed to pass through to your display. Formats not selected are tone-mapped to SDR by the server. SDR is always allowed."
-msgstr "Formatos HDR que se permite transmitir a tu pantalla. Los formatos no seleccionados los convierte el servidor a SDR mediante mapeo tonal. El SDR siempre está permitido."
+msgstr "Formatos HDR que se permite enviar a la pantalla. El servidor convierte a SDR mediante mapeo tonal los formatos no seleccionados. El SDR siempre está permitido."
 
 msgctxt "#30812"
 msgid "HDR10"
@@ -646,7 +647,7 @@ msgstr "Buscar servidores en la red local"
 
 msgctxt "#30845"
 msgid "Looks for Jellyfin servers on this network and lists the ones that answer. The one you choose is filled into the server address above."
-msgstr "Busca servidores Jellyfin en esta red y muestra los que responden. El que elijas se escribe en la dirección del servidor de arriba."
+msgstr "Busca servidores Jellyfin en esta red y muestra los que responden. El que se elija se escribe en la dirección del servidor de arriba."
 
 msgctxt "#30846"
 msgid "Select a server"
@@ -670,7 +671,7 @@ msgstr "Ningún servidor Jellyfin respondió — introduce la dirección manualm
 
 msgctxt "#30851"
 msgid "%s includes a path, which this add-on cannot use — enter the address manually"
-msgstr "%s incluye una ruta que este complemento no puede usar — introduce la dirección manualmente"
+msgstr "%s incluye una ruta que este Addon no puede usar — introduce la dirección manualmente"
 
 msgctxt "#30852"
 msgid "%s did not answer — the address it gave may not work here"
@@ -734,7 +735,7 @@ msgstr "Desactivado ignora los segmentos publicitarios, Automático los salta y 
 
 msgctxt "#30871"
 msgid "Off"
-msgstr "Desactivado"
+msgstr "Apagado"
 
 msgctxt "#30872"
 msgid "Auto"
@@ -762,7 +763,7 @@ msgstr "Segundos entre búsquedas de pausas detectadas desde que empezó la repr
 
 msgctxt "#30878"
 msgid "Skip Ad"
-msgstr "Saltar anuncio"
+msgstr "Saltar Anuncio"
 
 msgctxt "#30879"
 msgid "Close"
@@ -806,19 +807,19 @@ msgstr "Desactivado ignora los segmentos de avance, Automático los salta y Preg
 
 msgctxt "#30889"
 msgid "Skip Intro"
-msgstr "Saltar intro"
+msgstr "Saltar Intro"
 
 msgctxt "#30890"
 msgid "Skip Outro"
-msgstr "Saltar créditos"
+msgstr "Saltar Créditos"
 
 msgctxt "#30891"
 msgid "Skip Recap"
-msgstr "Saltar resumen"
+msgstr "Saltar Resumen"
 
 msgctxt "#30892"
 msgid "Skip Preview"
-msgstr "Saltar avance"
+msgstr "Saltar Avance"
 
 msgctxt "#30893"
 msgid "Skipped intro"
