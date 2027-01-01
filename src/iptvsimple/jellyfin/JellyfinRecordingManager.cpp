@@ -54,6 +54,21 @@ void HashCombine(uint64_t& hash, uint64_t value)
 {
   hash ^= value + 0x9e3779b97f4a7c15ULL + (hash << 6) + (hash >> 2);
 }
+
+// Named as Kodi names the seasons in its own video library.
+std::string SeasonFolderName(int season)
+{
+  if (season == 0)
+    return kodi::addon::GetLocalizedString(20381); // Specials
+
+  // Kodi's "Season {0:d}" is an fmt pattern, which the add-on cannot format.
+  std::string name = kodi::addon::GetLocalizedString(20358);
+  const std::string placeholder = "{0:d}";
+  const size_t pos = name.find(placeholder);
+  if (pos == std::string::npos)
+    return name + " " + std::to_string(season);
+  return name.replace(pos, placeholder.size(), std::to_string(season));
+}
 } // unnamed namespace
 
 JellyfinRecordingManager::JellyfinRecordingManager(
@@ -1308,9 +1323,16 @@ PVR_ERROR JellyfinRecordingManager::LoadRecordingsInternal()
       }
     }
 
-    // Directory (group recordings by series name or parent folder)
+    // Directory: the series, then the season when the guide gave one, as
+    // Jellyfin files them. Kodi nests recording folders on '/'.
     if (item.isMember("SeriesName") && !item["SeriesName"].asString().empty())
-      recording.SetDirectory(item["SeriesName"].asString());
+    {
+      std::string directory = item["SeriesName"].asString();
+      const Json::Value& season = item["ParentIndexNumber"];
+      if (season.isInt() && season.asInt() >= 0)
+        directory += "/" + SeasonFolderName(season.asInt());
+      recording.SetDirectory(directory);
+    }
 
     m_recordings.emplace_back(recording);
   }
